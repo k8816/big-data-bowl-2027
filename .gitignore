@@ -1,0 +1,34 @@
+# Competition raw data (Rules 2.4.b) — never commit
+Data/
+*.csv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.h5
+*.zip
+
+# Derived aggregates built locally (notebook writes CSVs here)
+DerivedData/
+
+# Competition description materials — local only
+CompetitionDescription/
+
+# Agent scratch notebooks — local only (copy keepers to cursor_user_run)
+notebooks/cursor_dev/
+
+# Generated artifacts (GIFs etc.) — local only
+outputs/
+
+# Personal planning notes — local only
+GAME_PLAN.md
+
+# Local / editor
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+*.egg-info/
+.pytest_cache/

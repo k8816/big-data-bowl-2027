@@ -1,5 +1,6 @@
 # Competition data must never be readable by the AI agent (Rules 2.4.b: Data Security)
 Data/
+DerivedData/
 *.csv
 *.parquet
 *.feather
@@ -8,5 +9,14 @@ Data/
 *.h5
 *.zip
 
-# Kevin's personal notebooks (may contain real data in cell outputs)
+# Personal notebooks (may contain real data in cell outputs)
 notebooks/user_dev/
+
+# Manuallyexecuted copies — agents must never see outputs (still git-tracked)
+# notebooks/cursor_user_run/
+
+# Local Python env — large; agents should not index site-packages
+.venv/
+
+# Generated artifacts (GIFs etc.)
+outputs/
