@@ -12,8 +12,8 @@ DerivedData/
 # Personal notebooks (may contain real data in cell outputs)
 notebooks/user_dev/
 
-# Manuallyexecuted copies — agents must never see outputs (still git-tracked)
-# notebooks/cursor_user_run/
+# Manually executed copies — agents must never see outputs (still git-tracked)
+notebooks/cursor_user_run/
 
 # Local Python env — large; agents should not index site-packages
 .venv/

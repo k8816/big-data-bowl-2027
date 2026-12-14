@@ -31,6 +31,7 @@ Modeling ideas under consideration include direct Combine → impact pathways an
 | `DerivedData/` | Local notebook-built tables (not committed) |
 | `DerivedData/Aggregate/` | Player / season-level aggregate tables |
 | `DerivedData/CombineTrackingAggregate/` | Per-rep and player-level Combine tracking metrics |
+| `DerivedData/Getoff_Modeling/` | Getoff training examples and play-level model scores |
 | `DERIVED_DATA_LINEAGE.md` | Map of derived CSVs → builder notebooks → source files |
 | `notebooks/` | Analysis notebooks (exploration, derived-table builders, visualizations) |
 | `src/` | Shared package code |

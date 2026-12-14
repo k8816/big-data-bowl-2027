@@ -1,32 +1,40 @@
 ---
-description: Personal Big Data Bowl 2027 project conventions (Always Apply)
+description: Big Data Bowl 2027 project conventions (Always Apply)
 alwaysApply: true
 ---
 
-# Personal Big Data Bowl 2027
+# Big Data Bowl 2027
 
-This is a **personal** project.
+This is a personal project. Agents must follow the conventions below on every task.
 
 ## README
 
-Keep a `README.md` at the project root. Create it if missing; update it when setup, run, or usage steps change.
+Keep a `README.md` at the project root. Create it if missing. Update it when setup, run, or usage steps change.
 
-## Branches & PRs
+## Branches and pull requests
 
-- Follow the `kevin_branch1` README playbook.
-- Agents use `kevin_cursor_agent_branch_*` branches with PRs targeting `kevin_branch1`.
+- Follow the playbook in `README.md`.
+- Agent branches should follow the naming convention described in the playbook.
+- Pull requests target the working branch named in the playbook.
 - Never push to `main`.
-- Wait for Kevin’s **explicit confirmation** before creating a new branch, opening a PR, or making a commit.
-- Local Mac edits are OK without publishing until Kevin asks to publish.
+- Wait for explicit confirmation before creating a branch, making a commit, or opening a pull request.
+- Local edits may remain unpublished until publishing is explicitly requested.
+
+## Notebooks
+
+- Do not execute notebooks.
+- Editing notebooks is allowed.
 
 ## Data layout
 
 - `Data/` and `DerivedData/` are local and gitignored.
-- Scratch notebooks go in `cursor_dev`.
-- Keepers go in `cursor_user_run`.
-- Exploration goes in `user_dev`.
+- Scratch notebooks belong in `notebooks/cursor_dev`.
+- Keeper notebooks belong in `notebooks/cursor_user_run`.
+- Exploration notebooks belong in `notebooks/user_dev`.
 
 ## Competition data
 
-- Never paste competition CSVs into AI chats.
-- Never commit those CSVs.
+- Do not read competition data or any CSV under any circumstances.
+- This prohibition includes files under `Data/`, CSV files under `DerivedData/`, and notebook outputs that embed competition rows.
+- Do not paste competition CSV contents into agent chat.
+- Do not commit competition CSVs.
